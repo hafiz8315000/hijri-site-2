@@ -1,0 +1,226 @@
+:root{
+  --night:#0B2E33;
+  --night-2:#0F3B40;
+  --emerald:#146356;
+  --gold:#C9A24B;
+  --gold-soft:#E4C77E;
+  --parchment:#F8F4E8;
+  --parchment-2:#F0E9D8;
+  --ink:#1D2B28;
+  --ink-soft:#4A5854;
+  --line:#D8CBA5;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,46,51,0.15);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+  margin:0;
+  background:var(--parchment);
+  color:var(--ink);
+  font-family:'Cairo','Noto Nastaliq Urdu',sans-serif;
+  direction:rtl;
+  line-height:1.8;
+}
+
+/* Decorative star pattern used as a hairline motif, not a photo */
+.star-rule{
+  height:18px;
+  background-image:radial-gradient(circle, var(--gold) 1.5px, transparent 1.6px);
+  background-size:22px 22px;
+  opacity:.55;
+}
+
+header.site-header{
+  background:linear-gradient(180deg,var(--night) 0%, var(--night-2) 100%);
+  color:var(--parchment);
+  padding:14px 6vw;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{
+  display:flex;align-items:center;gap:12px;
+  font-family:'Amiri',serif;
+  font-size:1.5rem;
+  color:var(--gold-soft);
+}
+.brand svg{width:34px;height:34px;}
+nav.site-nav a{
+  color:var(--parchment);
+  text-decoration:none;
+  margin-inline-start:22px;
+  font-size:.98rem;
+  opacity:.85;
+  border-bottom:1px solid transparent;
+  padding-bottom:3px;
+}
+nav.site-nav a:hover{opacity:1;border-color:var(--gold);}
+
+.hero{
+  position:relative;
+  background:radial-gradient(ellipse at top left, var(--night-2), var(--night) 70%);
+  color:var(--parchment);
+  padding:64px 6vw 90px;
+  overflow:hidden;
+  text-align:center;
+}
+.hero .crescent-decor{
+  position:absolute;
+  top:-60px; inset-inline-end:-40px;
+  width:260px; height:260px;
+  opacity:.18;
+}
+.hero h1{
+  font-family:'Amiri',serif;
+  font-size:clamp(1.9rem,4vw,2.9rem);
+  margin:0 0 10px;
+  color:#fff;
+}
+.hero p.lead{
+  color:var(--gold-soft);
+  max-width:640px;
+  margin:0 auto 34px;
+  font-size:1.05rem;
+}
+
+/* Converter card — the signature element */
+.converter{
+  position:relative;
+  max-width:880px;
+  margin:-56px auto 0;
+  background:var(--parchment);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:30px 26px 24px;
+}
+.converter .tabs{
+  display:flex;
+  gap:8px;
+  margin-bottom:20px;
+  border-bottom:1px solid var(--line);
+}
+.converter .tabs button{
+  flex:1;
+  padding:12px 10px;
+  background:transparent;
+  border:none;
+  font-family:inherit;
+  font-size:1rem;
+  color:var(--ink-soft);
+  cursor:pointer;
+  border-bottom:3px solid transparent;
+}
+.converter .tabs button.active{
+  color:var(--emerald);
+  border-bottom-color:var(--gold);
+  font-weight:700;
+}
+.panel{display:none;}
+.panel.active{display:grid; gap:16px; grid-template-columns:1fr 1fr 1fr auto;}
+@media (max-width:720px){.panel.active{grid-template-columns:1fr 1fr;}}
+
+.field{display:flex;flex-direction:column;gap:6px;}
+.field label{font-size:.85rem;color:var(--ink-soft);}
+.field select, .field input{
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+  font-family:inherit;
+  font-size:1rem;
+  color:var(--ink);
+}
+.btn-convert{
+  align-self:end;
+  background:var(--emerald);
+  color:#fff;
+  border:none;
+  padding:11px 26px;
+  border-radius:8px;
+  font-size:1rem;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s ease;
+}
+.btn-convert:hover{background:#0f4f45;}
+
+.result{
+  margin-top:22px;
+  padding:20px;
+  background:var(--parchment-2);
+  border-radius:10px;
+  border:1px dashed var(--gold);
+  text-align:center;
+  display:none;
+}
+.result.show{display:block;}
+.result .big-date{
+  font-family:'Amiri',serif;
+  font-size:1.6rem;
+  color:var(--emerald);
+}
+.result .sub-date{color:var(--ink-soft);font-size:.95rem;margin-top:4px;}
+
+/* Today strip */
+.today-strip{
+  max-width:880px;
+  margin:22px auto 0;
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+.today-strip .chip{
+  background:var(--night-2);
+  color:var(--gold-soft);
+  padding:10px 18px;
+  border-radius:999px;
+  font-size:.92rem;
+}
+
+main{max-width:1000px;margin:0 auto;padding:56px 6vw;}
+section.info{margin-bottom:56px;}
+section.info h2{
+  font-family:'Amiri',serif;
+  color:var(--emerald);
+  font-size:1.6rem;
+  border-inline-start:4px solid var(--gold);
+  padding-inline-start:12px;
+}
+section.info p{color:var(--ink-soft);max-width:760px;}
+
+table.months{width:100%;border-collapse:collapse;margin-top:18px;}
+table.months th, table.months td{
+  padding:10px 12px;
+  border-bottom:1px solid var(--line);
+  text-align:right;
+}
+table.months th{color:var(--emerald);font-family:'Amiri',serif;}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px;}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:18px;
+}
+.card h3{margin:0 0 8px;color:var(--emerald);font-family:'Amiri',serif;font-size:1.1rem;}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+footer{
+  background:var(--night);
+  color:var(--parchment);
+  padding:34px 6vw;
+  text-align:center;
+  font-size:.9rem;
+}
+footer a{color:var(--gold-soft);text-decoration:none;}
+footer .links{margin-bottom:12px;}
+footer .links a{margin:0 10px;}
+
+.static-page main{padding-top:40px;}
+.static-page h1{font-family:'Amiri',serif;color:var(--emerald);}

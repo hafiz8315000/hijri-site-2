@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التقويم الهجري | تحويل التاريخ الهجري والميلادي</title>
+<meta name="description" content="تقويم هجري مجاني عبر الإنترنت — حوّل التاريخ الميلادي إلى الهجري والتاريخ الهجري إلى الميلادي فوراً. تاريخ اليوم الهجري، أسماء الأشهر الهجرية وأهم المناسبات الإسلامية.">
+<meta name="keywords" content="التقويم الهجري, التاريخ الهجري, تحويل التاريخ, تقويم اسلامي, التاريخ الهجري اليوم, تحويل ميلادي الى هجري">
+<link rel="canonical" href="https://hijricalendar365.com/">
+<meta property="og:title" content="التقويم الهجري | تحويل التاريخ">
+<meta property="og:description" content="تحويل فوري بين التاريخ الميلادي والهجري — مجاني ودقيق.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:url" content="https://hijricalendar365.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "التقويم الهجري",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "أداة مجانية لتحويل التاريخ بين الميلادي والهجري عبر الإنترنت"
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M14 3a9 9 0 1 0 7 14.9A9 9 0 0 1 14 3Z" stroke="#C9A24B" stroke-width="1.4"/></svg>
+    التقويم الهجري
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="index.html#about-hijri">ما هو التقويم الهجري</a>
+    <a href="about.html">من نحن</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <svg class="crescent-decor" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#C9A24B" stroke-width="2"/><circle cx="65" cy="42" r="34" fill="#0B2E33"/></svg>
+  <h1>محوّل التاريخ الهجري والميلادي</h1>
+  <p class="lead">أدخل تاريخك واحصل على التاريخ الهجري أو الميلادي بنقرة واحدة — دقيق، سريع، ومجاني بالكامل.</p>
+
+  <div class="converter">
+    <div class="tabs">
+      <button class="active" data-tab="gth">ميلادي إلى هجري</button>
+      <button data-tab="htg">هجري إلى ميلادي</button>
+    </div>
+
+    <div class="panel active" id="panel-gth">
+      <div class="field"><label for="g-day">اليوم</label><select id="g-day"></select></div>
+      <div class="field"><label for="g-month">الشهر</label><select id="g-month"></select></div>
+      <div class="field"><label for="g-year">السنة</label><select id="g-year"></select></div>
+      <button class="btn-convert" id="btn-gth">تحويل</button>
+    </div>
+
+    <div class="panel" id="panel-htg">
+      <div class="field"><label for="h-day">اليوم</label><select id="h-day"></select></div>
+      <div class="field"><label for="h-month">الشهر</label><select id="h-month"></select></div>
+      <div class="field"><label for="h-year">السنة</label><select id="h-year"></select></div>
+      <button class="btn-convert" id="btn-htg">تحويل</button>
+    </div>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <div class="today-strip">
+    <div class="chip" id="today-g">—</div>
+    <div class="chip" id="today-h">—</div>
+  </div>
+</section>
+
+<div class="star-rule"></div>
+
+<main>
+  <section class="info" id="about-hijri">
+    <h2>ما هو التقويم الهجري؟</h2>
+    <p>التقويم الهجري هو تقويم قمري تبدأ سنته من هجرة النبي محمد ﷺ من مكة إلى المدينة المنورة. يتكون العام الهجري من 12 شهراً قمرياً، ويكون كل شهر إما 29 أو 30 يوماً وفقاً لدورة القمر، ولهذا فإن السنة الهجرية أقصر من السنة الميلادية بنحو 10 إلى 11 يوماً. تُحدَّد مواعيد الأشهر الإسلامية المهمة مثل رمضان وشوال وذو الحجة وفقاً لهذا التقويم.</p>
+  </section>
+
+  <section class="info">
+    <h2>أسماء الأشهر الهجرية</h2>
+    <table class="months">
+      <thead><tr><th>الرقم</th><th>اسم الشهر</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>محرم</td></tr>
+        <tr><td>2</td><td>صفر</td></tr>
+        <tr><td>3</td><td>ربيع الأول</td></tr>
+        <tr><td>4</td><td>ربيع الآخر</td></tr>
+        <tr><td>5</td><td>جمادى الأولى</td></tr>
+        <tr><td>6</td><td>جمادى الآخرة</td></tr>
+        <tr><td>7</td><td>رجب</td></tr>
+        <tr><td>8</td><td>شعبان</td></tr>
+        <tr><td>9</td><td>رمضان</td></tr>
+        <tr><td>10</td><td>شوال</td></tr>
+        <tr><td>11</td><td>ذو القعدة</td></tr>
+        <tr><td>12</td><td>ذو الحجة</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="info">
+    <h2>أهم المناسبات الإسلامية</h2>
+    <div class="card-grid">
+      <div class="card"><h3>شهر رمضان المبارك</h3><p>شهر الصيام — الشهر التاسع في التقويم الهجري.</p></div>
+      <div class="card"><h3>عيد الفطر</h3><p>يُحتفل به في أول يوم من شوال، بمناسبة انتهاء شهر رمضان.</p></div>
+      <div class="card"><h3>عيد الأضحى</h3><p>يُحتفل به في العاشر من ذو الحجة، بمناسبة موسم الحج.</p></div>
+      <div class="card"><h3>محرم / عاشوراء</h3><p>بداية السنة الهجرية، ويوم عاشوراء في العاشر من محرم.</p></div>
+    </div>
+  </section>
+
+  <section class="info">
+    <h2>كيف يعمل هذا المحوّل؟</h2>
+    <p>تعتمد هذه الأداة على الخوارزمية الحسابية المعروفة (التقويم الهجري الجدولي) للتحويل بين التاريخ الميلادي والهجري، وهي موثوقة للاستخدام العام. وبما أن التاريخ الهجري الفعلي يعتمد على رؤية الهلال، يُنصح دائماً بالتأكد من إعلان الجهات الرسمية المحلية للأمور الشرعية مثل الصيام أو الأعياد.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="links">
+    <a href="about.html">من نحن</a>
+    <a href="privacy.html">سياسة الخصوصية</a>
+    <a href="contact.html">اتصل بنا</a>
+  </div>
+  <p>© 2026 التقويم الهجري — جميع الحقوق محفوظة.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
